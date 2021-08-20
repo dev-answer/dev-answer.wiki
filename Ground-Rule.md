@@ -6,9 +6,14 @@
 - graphQL query문은 컴포넌트 밖으로 뺀다.
 - 컴포넌트는 함수 선언식으로 작성한다.
 - 스타일드 컴포넌트 사이는 개행한다.
-- type 관리는 src/types/*에서 관리한다.
+- type은 `src/types/*`에서 관리한다.
 
 ## 명명기법
 - 레이아웃이나 스타일을 잡는 컴포넌트명은 ~Area를 사용한다.
 - 매개변수의 타입명은 ~Input, ~Payload를 최대한 따른다.
-- findOne(ByXXId), findMany(ByXXId)
+- `findOne(ByXXId)`, `findMany(ByXXId)`
+
+
+
+<br /><br /><br /><br />
+Last updated 2021.08.21
