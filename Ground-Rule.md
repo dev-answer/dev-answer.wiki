@@ -4,7 +4,7 @@
 
 ## 코드 스타일
 - graphQL query문은 컴포넌트 밖으로 뺀다.
-- 컴포넌트는 함수 선언식으로 작성한다.
+- 컴포넌트는 Arrow Function로 작성한다.
 - 스타일드 컴포넌트 사이는 개행한다.
 - type은 `src/types/*`에서 관리한다.
 
@@ -13,6 +13,15 @@
 - 매개변수의 타입명은 ~Input, ~Payload를 최대한 따른다.
 - `findOne(ByXXId)`, `findMany(ByXXId)`
 
+## 기타
+- 서버 리스폰스 공통 타입 정의
+  ```ts
+  interface ResponseDTO<T> {
+    data: T | null
+    status: number
+    message: string
+  }
+```
 
 
 <br /><br /><br /><br />
